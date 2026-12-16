@@ -35,6 +35,12 @@ The app opens in your browser automatically. To keep it in the terminal or choos
 dotnet cockpit --no-browser --port 5230
 ```
 
+Open `http://127.0.0.1:5230/` when using the command above. Start Cockpit from your repository root to see its local tool manifest.
+
+### If the tool does not launch on Windows
+
+Run `dotnet --info` and `dotnet tool list --global` in the same terminal. If Windows reports that an application control policy blocked `dotnet-cockpit.exe`, ask your administrator to review the blocked file. Include the SDK version, tool version and exact error without personal paths in [issue #7](https://github.com/capjan/dotnet-cockpit/issues/7).
+
 ## What it does
 
 - Shows the SDKs and runtimes visible to the active `dotnet` host.
